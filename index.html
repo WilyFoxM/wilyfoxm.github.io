@@ -1,25 +1,29 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WilyFoxM</title>
+<meta name="theme-color" content="#031021">
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100svh;display:grid;place-items:center;background:#101419;color:#f8f6ef;font:1rem system-ui,sans-serif}
-main{width:min(88%,32rem)}
-h1{font-size:clamp(3rem,12vw,5.5rem);letter-spacing:-.06em;margin:.2em 0 .6em}
-a{color:inherit;text-underline-offset:.25em}
-a:hover,a:focus-visible{color:#ff9966}
-.project{display:flex;align-items:center;gap:1em;padding:1.25em 0;border-block:1px solid #3c4149;text-decoration:none;font-weight:600}
-svg{fill:#ff9966}
-span{margin-left:auto}
+body{margin:0;color:#e3fbff;background:#031021;font:14px 'Courier New',monospace}
+canvas{position:fixed;inset:0;width:100%;height:100%;background:radial-gradient(ellipse at 38% -15%,#105974 0%,#062944 36%,#031329 65%,#020915 100%)}
+main{position:absolute;top:56%;width:100%;text-align:center;pointer-events:none}
+h1{margin:0 auto;width:min(78vw,78vh,810px);font: bold 10vw monospace}
+h1 svg{display:block;width:100%;filter:drop-shadow(0 4px #29789b) drop-shadow(0 0 18px #3cdfff42)}
+button{position:fixed;inset:0;width:100%;height:100%;border:0;background:none}
+button:focus-visible{outline:2px solid #91ecff;outline-offset:-4px}
+@media(max-width:600px){h1{width:88vw}}
 </style>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
 <main>
-<a href="https://github.com/WilyFoxM">GitHub ↗</a>
-<h1>WilyFoxM</h1>
-<a class="project" href="/block-blast-solver/">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="15" height="15" rx="3"/><rect y="17" width="15" height="15" rx="3"/><rect x="17" y="17" width="15" height="15" rx="3"/></svg>
-Block Blast Solver <span aria-hidden="true">→</span>
-</a>
+<h1 aria-label="WilyFoxM">WilyFoxM</h1>
+
 </main>
+<button aria-label="Pause animation" hidden></button>
+<script src="ocean.js"></script>
+</body>
 </html>
